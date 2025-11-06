@@ -6,7 +6,7 @@ Pure React + Tailwind template with shadcn/ui baked in. **Use this README as the
 
 ---
 
-## 🤖 AI Development Guide
+## 🤖 Development Guide
 
 ### Stack Overview
 - Client-only routing powered by React + Wouter.
